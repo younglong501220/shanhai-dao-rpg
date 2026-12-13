@@ -104,9 +104,9 @@ export const ALL_TRAITS: Trait[] = [
   // 紅色神級
   {
     id: 't_guigu',
-    name: '鬼谷內門',
+    name: '天機內門',
     rarity: 'red',
-    desc: '身負鬼谷子嫡傳真意，攻擊+35，悟性+35，防禦+10',
+    desc: '身負天機子嫡傳真意，攻擊+35，悟性+35，防禦+10',
     atk: 35,
     int: 35,
     def: 10,

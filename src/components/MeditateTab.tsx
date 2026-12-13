@@ -3,6 +3,7 @@ import { Player } from '../types/game';
 import { sound } from '../utils/audio';
 import { Hourglass, Sparkles, Heart, AlertOctagon, Flame } from 'lucide-react';
 
+import xianxiaTribulationArtImg from '../assets/images/xianxia_tribulation_art_1790696983702.jpg';
 interface Props {
   player: Player;
   onMeditate: (years: number) => void;
@@ -21,7 +22,7 @@ export const MeditateTab: React.FC<Props> = ({ player, onMeditate }) => {
       {/* Seclusion Artwork Hero */}
       <div className="relative rounded-xl overflow-hidden border border-amber-900/40 shadow-2xl h-44 flex flex-col justify-end p-6 bg-gradient-to-t from-[#0e1117] via-[#0e1117]/80 to-transparent">
         <img
-          src="/src/assets/images/xianxia_tribulation_art_1790696983702.jpg"
+          src={xianxiaTribulationArtImg}
           alt="洞府靜修"
           className="absolute inset-0 w-full h-full object-cover object-center -z-10 brightness-50 contrast-125"
         />

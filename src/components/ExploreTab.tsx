@@ -3,6 +3,7 @@ import { Player } from '../types/game';
 import { sound } from '../utils/audio';
 import { Compass, Sparkles, Skull, Mountain, Zap, Flame, Trees, Footprints } from 'lucide-react';
 
+import xianxiaHeroBgImg from '../assets/images/xianxia_hero_bg_1790696968009.jpg';
 interface Props {
   player: Player;
   onExploreRegion: (regionKey: 'forest' | 'leize' | 'huafeng' | 'forbidden') => void;
@@ -19,7 +20,7 @@ export const ExploreTab: React.FC<Props> = ({
       {/* Hero Banner with Chinese ink wash artwork */}
       <div className="relative rounded-xl overflow-hidden border border-amber-900/40 shadow-2xl h-44 md:h-52 flex flex-col justify-end p-6 bg-gradient-to-t from-[#0e1117] via-[#0e1117]/80 to-transparent">
         <img
-          src="/src/assets/images/xianxia_hero_bg_1790696968009.jpg"
+          src={xianxiaHeroBgImg}
           alt="山海經大荒世界"
           className="absolute inset-0 w-full h-full object-cover object-center -z-10 brightness-60 contrast-125"
         />

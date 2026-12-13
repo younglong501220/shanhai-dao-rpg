@@ -4,6 +4,7 @@ import { SCRIPTURE_PAVILION_ITEMS } from '../data/gameData';
 import { sound } from '../utils/audio';
 import { Landmark, Shield, Swords, Award, BookOpen, Coins, CheckCircle, ChevronRight } from 'lucide-react';
 
+import xianxiaSectSanctuaryImg from '../assets/images/xianxia_sect_sanctuary_1790696995924.jpg';
 interface Props {
   player: Player;
   onJoinSect: (name: string, type: SectType) => void;
@@ -29,7 +30,7 @@ export const SectTab: React.FC<Props> = ({
         {/* Unjoined Banner */}
         <div className="relative rounded-xl overflow-hidden border border-amber-900/40 shadow-2xl h-44 flex flex-col justify-end p-6 bg-gradient-to-t from-[#0e1117] via-[#0e1117]/80 to-transparent">
           <img
-            src="/src/assets/images/xianxia_sect_sanctuary_1790696995924.jpg"
+            src={xianxiaSectSanctuaryImg}
             alt="宗門仙山"
             className="absolute inset-0 w-full h-full object-cover object-center -z-10 brightness-60 contrast-125"
           />

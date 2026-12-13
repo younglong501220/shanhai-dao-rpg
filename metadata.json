@@ -1,6 +1,5 @@
 {
-  "name": "鬼谷八荒·逆天改命",
-  "description": "經典修仙單機RPG網頁版：先天氣運洗練、境界突破天道雷劫、逆天改命神級被動、山海經隨機歷練、萬寶閣拍賣會與殺人奪寶、正邪宗門爭霸！",
-  "requestFramePermissions": [],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+  "name": "山海問道·逆天改命",
+  "description": "原創修仙單機 RPG：先天氣運洗練、境界突破天道雷劫、逆天改命神級被動、山海隨機歷練、萬寶閣交易與仙盟爭霸。",
+  "requestFramePermissions": []
 }

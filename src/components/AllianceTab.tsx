@@ -19,6 +19,7 @@ import {
   FORTIFICATION_TIERS,
 } from '../data/gameData';
 import { sound } from '../utils/audio';
+import xianxiaSectSanctuaryImg from '../assets/images/xianxia_sect_sanctuary_1790696995924.jpg';
 import {
   Globe2,
   Shield,
@@ -118,7 +119,7 @@ export const AllianceTab: React.FC<Props> = ({
   >('territories');
 
   // Creation form state
-  const [createName, setCreateName] = useState('鬼谷八荒仙盟');
+  const [createName, setCreateName] = useState('山海問道仙盟');
   const [createMotto, setCreateMotto] = useState('集結萬界仙修，踏碎凌霄，問鼎八荒！');
   const [selectedCrest, setSelectedCrest] = useState('🐉');
 
@@ -181,7 +182,7 @@ export const AllianceTab: React.FC<Props> = ({
         {/* Banner */}
         <div className="relative rounded-xl overflow-hidden border border-amber-900/40 shadow-2xl h-48 flex flex-col justify-end p-6 bg-gradient-to-t from-[#0e1117] via-[#0e1117]/80 to-transparent">
           <img
-            src="/src/assets/images/xianxia_sect_sanctuary_1790696995924.jpg"
+            src={xianxiaSectSanctuaryImg}
             alt="跨服仙盟爭霸"
             className="absolute inset-0 w-full h-full object-cover object-center -z-10 brightness-50 contrast-125"
           />
@@ -1399,7 +1400,7 @@ export const AllianceTab: React.FC<Props> = ({
           {/* Hero Banner */}
           <div className="relative rounded-xl overflow-hidden border border-purple-800/50 shadow-2xl p-6 bg-gradient-to-r from-purple-950/70 via-[#151924] to-[#0e1117]">
             <img
-              src="/src/assets/images/xianxia_sect_sanctuary_1790696995924.jpg"
+              src={xianxiaSectSanctuaryImg}
               alt="仙盟藏經閣"
               className="absolute inset-0 w-full h-full object-cover object-center -z-10 brightness-40 contrast-125"
             />
@@ -1806,7 +1807,7 @@ export const AllianceTab: React.FC<Props> = ({
           {/* Hero Banner */}
           <div className="relative rounded-xl overflow-hidden border border-amber-600/60 shadow-2xl p-6 bg-gradient-to-r from-amber-950/70 via-[#1a1528] to-[#0e1117]">
             <img
-              src="/src/assets/images/xianxia_sect_sanctuary_1790696995924.jpg"
+              src={xianxiaSectSanctuaryImg}
               alt="仙盟戰功商店"
               className="absolute inset-0 w-full h-full object-cover object-center -z-10 brightness-40 contrast-125"
             />

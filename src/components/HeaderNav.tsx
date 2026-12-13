@@ -39,7 +39,7 @@ export const HeaderNav: React.FC<Props> = ({
       <div className="flex items-center gap-2">
         <span className="text-xl">☯️</span>
         <h1 className="text-base md:text-lg font-extrabold tracking-wider text-transparent bg-clip-text bg-gradient-to-r from-amber-200 via-yellow-400 to-amber-500 whitespace-nowrap">
-          鬼谷八荒 · 逆天改命
+          山海問道 · 逆天改命
         </h1>
       </div>
 

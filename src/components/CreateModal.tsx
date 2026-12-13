@@ -9,11 +9,11 @@ interface Props {
 }
 
 const RANDOM_NAMES = [
-  '韓立', '厲飛雨', '白小純', '蕭炎', '王林', '方平', '孟浩', '蘇銘', '石昊', '林動', '徐鳳年', '陳平安'
+  '沈青川', '林墨', '蘇雲舟', '顧長歌', '葉知秋', '陸明遠', '白清寒', '謝無涯', '秦照夜', '溫如玉', '楚雲深', '方寸心'
 ];
 
 export const CreateModal: React.FC<Props> = ({ onStartGame }) => {
-  const [name, setName] = useState<string>('韓立');
+  const [name, setName] = useState<string>('沈青川');
   const [gender, setGender] = useState<'male' | 'female'>('male');
   const [slots, setSlots] = useState<{ trait: Trait; locked: boolean }[]>(() => {
     // Pick 3 initial traits
@@ -84,7 +84,7 @@ export const CreateModal: React.FC<Props> = ({ onStartGame }) => {
             <Sparkles className="w-3.5 h-3.5" /> 鴻蒙初闢 · 天命輪迴 <Sparkles className="w-3.5 h-3.5" />
           </div>
           <h1 className="text-2xl md:text-3xl font-bold tracking-wider text-transparent bg-clip-text bg-gradient-to-r from-amber-200 via-yellow-400 to-amber-500">
-            ✦ 鬼谷八荒 · 轉世降生 ✦
+            ✦ 山海問道 · 轉世降生 ✦
           </h1>
           <p className="text-xs md:text-sm text-slate-400 mt-2 max-w-lg mx-auto">
             投胎轉世之際，請隨機搖取先天氣運以逆天改命。可鎖定心儀氣運，洗出神級紅光天賦！

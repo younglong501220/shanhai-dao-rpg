@@ -51,7 +51,7 @@ const TERRITORIES_KEY = 'guigubahuang_territories_save_v1';
 const DIPLOMATIC_LOGS_KEY = 'guigubahuang_diplomatic_logs_v1';
 
 const DEFAULT_PLAYER: Player = {
-  name: '韓立',
+  name: '沈青川',
   gender: 'male',
   title: '八荒散修',
   realmIdx: 0,

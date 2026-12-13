@@ -18,7 +18,7 @@ export const HelpModal: React.FC<Props> = ({ onClose }) => {
 
         <div className="text-center mb-6">
           <h2 className="text-2xl font-bold text-amber-300">
-            ✦ 《鬼谷八荒·逆天改命》 遊戲指南 ✦
+            ✦ 《山海問道·逆天改命》 遊戲指南 ✦
           </h2>
           <p className="text-xs text-slate-400 mt-1">
             修仙之道，逆天而行。天地不仁，以萬物為芻狗。
@@ -31,7 +31,7 @@ export const HelpModal: React.FC<Props> = ({ onClose }) => {
               <Sparkles className="w-4 h-4 text-amber-400" /> 1. 先天氣運洗練
             </h4>
             <p>
-              開局轉世之時，可無限制隨機骰取三條先天氣運。抽中珍貴神級紅光（如【鬼谷內門】、【龍皇真骨】、【武法精通】）時可點擊鎖頭鎖定，繼續洗練剩餘槽位！
+              開局轉世之時，可無限制隨機骰取三條先天氣運。抽中珍貴神級紅光（如【天機內門】、【龍皇真骨】、【武法精通】）時可點擊鎖頭鎖定，繼續洗練剩餘槽位！
             </p>
           </div>
 
