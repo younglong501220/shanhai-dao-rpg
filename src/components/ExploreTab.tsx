@@ -3,7 +3,7 @@ import { Player } from '../types/game';
 import { sound } from '../utils/audio';
 import { Compass, Sparkles, Skull, Mountain, Zap, Flame, Trees, Footprints } from 'lucide-react';
 
-import xianxiaHeroBgImg from '../assets/images/xianxia_hero_bg_1790696968009.jpg';
+import xianxiaHeroBgImg from '../assets/images/xianxia_hero_bg_1790696968009.webp';
 interface Props {
   player: Player;
   onExploreRegion: (regionKey: 'forest' | 'leize' | 'huafeng' | 'forbidden') => void;

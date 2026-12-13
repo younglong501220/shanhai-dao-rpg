@@ -19,7 +19,7 @@ import {
   FORTIFICATION_TIERS,
 } from '../data/gameData';
 import { sound } from '../utils/audio';
-import xianxiaSectSanctuaryImg from '../assets/images/xianxia_sect_sanctuary_1790696995924.jpg';
+import xianxiaSectSanctuaryImg from '../assets/images/xianxia_sect_sanctuary_1790696995924.webp';
 import {
   Globe2,
   Shield,

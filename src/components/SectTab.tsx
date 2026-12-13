@@ -4,7 +4,7 @@ import { SCRIPTURE_PAVILION_ITEMS } from '../data/gameData';
 import { sound } from '../utils/audio';
 import { Landmark, Shield, Swords, Award, BookOpen, Coins, CheckCircle, ChevronRight } from 'lucide-react';
 
-import xianxiaSectSanctuaryImg from '../assets/images/xianxia_sect_sanctuary_1790696995924.jpg';
+import xianxiaSectSanctuaryImg from '../assets/images/xianxia_sect_sanctuary_1790696995924.webp';
 interface Props {
   player: Player;
   onJoinSect: (name: string, type: SectType) => void;

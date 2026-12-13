@@ -3,7 +3,7 @@ import { Player } from '../types/game';
 import { sound } from '../utils/audio';
 import { Hourglass, Sparkles, Heart, AlertOctagon, Flame } from 'lucide-react';
 
-import xianxiaTribulationArtImg from '../assets/images/xianxia_tribulation_art_1790696983702.jpg';
+import xianxiaTribulationArtImg from '../assets/images/xianxia_tribulation_art_1790696983702.webp';
 interface Props {
   player: Player;
   onMeditate: (years: number) => void;
